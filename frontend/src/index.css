@@ -1,0 +1,7 @@
+/* Reset global CSS - all styles managed in App.css */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
